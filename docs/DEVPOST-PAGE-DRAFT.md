@@ -98,8 +98,8 @@ See SETUP.md for the full version. Short version:
 | App 2 — Parking permits | `python3 --version` (same check) | `python3 app2_parking/demo.py` |
 
 - Functional app URL: https://jlhpacheco.github.io/kiroween-skeleton-crew/
-- Demo video (under 3 minutes): **Built — 2 minutes 52 seconds, under the 3-minute cap. Being uploaded to YouTube for this submission.**
-- VIDEO URL: [to be added after upload]
+- Demo video (under 3 minutes): **Built — 2 minutes 52 seconds, under the 3-minute cap. Video link: https://www.youtube.com/watch?v=CkWFl4yLjOQ**
+- VIDEO URL: https://www.youtube.com/watch?v=CkWFl4yLjOQ
 
 ## Facts box (for judges)
 
