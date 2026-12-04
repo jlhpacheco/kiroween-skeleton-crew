@@ -97,8 +97,9 @@ See SETUP.md for the full version. Short version:
 | App 1 — EDD claims | `python3 --version` (nothing to install — stdlib only) | `python3 app1_unemployment/demo.py` |
 | App 2 — Parking permits | `python3 --version` (same check) | `python3 app2_parking/demo.py` |
 
-- Functional app URL: **TO-DO — not yet hosted. No URL is claimed in this draft.**
-- Demo video (under 3 minutes): **TO-DO — shot list only, see SETUP.md. No video exists yet.**
+- Functional app URL: https://jlhpacheco.github.io/kiroween-skeleton-crew/
+- Demo video (under 3 minutes): **Built — 2 minutes 52 seconds, under the 3-minute cap. Being uploaded to YouTube for this submission.**
+- VIDEO URL: [to be added after upload]
 
 ## Facts box (for judges)
 
